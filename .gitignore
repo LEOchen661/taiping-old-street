@@ -11,3 +11,13 @@ desktop.ini
 # Python 中间产物
 __pycache__/
 *.pyc
+
+# 本地图片（已托管到 Cloudinary CDN，本地仅作备份）
+*.webp
+
+# Cloudinary 上传工具、凭证与映射（不进版本库）
+.cloudinary-tools/
+
+# 旧副本与本地转换脚本
+Untitled-2.html
+convert_to_webp.py

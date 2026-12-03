@@ -39,6 +39,12 @@ git push origin main
 - 关联仓库：`LEOchen661/taiping-old-street`，生产分支 `main`
 - 每次 push 到 `main`，Cloudflare 自动拉取并发布；可在 Pages 控制台查看部署记录与线上地址
 
+### 4. 图片托管：Cloudinary CDN
+
+- 39 张章节配图已上传到 Cloudinary，页面直接引用 `https://res.cloudinary.com/hp0p1w5z/image/upload/<hash>.webp`
+- 本地 `*.webp` 仅作备份，不纳入版本库，也不随 Pages 部署
+- 上传工具与凭证位于 `.cloudinary-tools/`（已被 `.gitignore` 忽略）：`upload.js` 批量上传、`rewrite.js` 回填链接、`cloudinary-map.json` 文件名到 CDN URL 的映射
+
 ## 目录结构
 
 | 路径 | 说明 |
@@ -46,10 +52,11 @@ git push origin main
 | `index.html` | 站点入口与页面结构 |
 | `style.css` | 暗黑文艺风样式（含移动端适配） |
 | `pages.config.json` | Cloudflare Pages 部署配置（输出目录为根目录） |
-| `*.webp` | 章节配图 |
 | `README.md` | 项目与工作流说明 |
 
 ## 未纳入版本库的本地文件
 
+- `*.webp`：本地图片备份，已托管到 Cloudinary CDN
+- `.cloudinary-tools/`：Cloudinary 上传脚本、凭证与映射（含 `.env` 密钥，勿提交）
 - `Untitled-2.html`：旧备份副本，与 `index.html` 重复，不参与发布
 - `convert_to_webp.py`：图片格式转换脚本，仅本地工具用途

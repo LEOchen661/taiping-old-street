@@ -21,7 +21,7 @@ body {
     align-items: center;
     justify-content: center;
     background: linear-gradient(rgba(22, 21, 20, 0.7), rgba(22, 21, 20, 0.9)),
-                url('280a6cb95d2c6a21e1fd1da33b6ea319.webp') center/cover fixed;
+                url('https://res.cloudinary.com/hp0p1w5z/image/upload/280a6cb95d2c6a21e1fd1da33b6ea319.webp') center/cover fixed;
 }
 
 .hero-title {
