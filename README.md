@@ -32,6 +32,7 @@ git push origin main
 
 ### 3. Cloudflare Pages 自动部署
 
+- 线上地址：https://taiping-old-street.pages.dev/
 - 部署方式：Cloudflare Pages 直连 GitHub 仓库
 - 构建命令：留空（静态站点无需构建）
 - 构建输出目录：`.`（仓库根目录）
