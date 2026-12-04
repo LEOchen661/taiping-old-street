@@ -136,6 +136,13 @@ footer {
 
     .gallery-panel {
         width: 100%;
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .gallery-panel img,
+    .gallery-panel .img-span-2 {
+        height: 300px;
     }
 
     .hero-title {
